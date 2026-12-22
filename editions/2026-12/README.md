@@ -4,7 +4,7 @@
 
 > 这几天，为了应付港大的期末考试，我一直在让 AI 教我怎么在没有 AI 的情况下做数学题。
 
-[整期图文下载（ZIP，17.2 MB）](https://github.com/by-hanbai/by-bai/releases/download/vol-006/by-bai-2026-12.zip)　·　[全部附件](https://github.com/by-hanbai/by-bai/releases/tag/vol-006)　·　[全部月刊](../../README.md)
+[下载整期 ZIP · 17.2 MB](https://github.com/by-hanbai/by-bai/releases/download/vol-006/by-bai-2026-12.zip)　·　[全部月刊](../../README.md)
 
 <p align="left">
   <img src="cover.jpg" width="234" alt="数学与文明月刊封面">

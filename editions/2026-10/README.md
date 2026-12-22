@@ -4,7 +4,7 @@
 
 > 平时在学校和求职的讨论里，听得最多、也最让人心里发毛的一个问题就是：AI 到底要替代谁？
 
-[整期图文下载（ZIP，22.0 MB）](https://github.com/by-hanbai/by-bai/releases/download/vol-004/by-bai-2026-10.zip)　·　[全部附件](https://github.com/by-hanbai/by-bai/releases/tag/vol-004)　·　[全部月刊](../../README.md)
+[下载整期 ZIP · 22.0 MB](https://github.com/by-hanbai/by-bai/releases/download/vol-004/by-bai-2026-10.zip)　·　[全部月刊](../../README.md)
 
 <p align="left">
   <img src="cover.jpg" width="234" alt="我们这一代月刊封面">
