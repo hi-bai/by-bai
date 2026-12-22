@@ -1,6 +1,6 @@
 # 《不在任何地图上》创作提示词
 
-[在 B 站观看](https://www.bilibili.com/video/BV1cVkszfETq/)　·　[观看参考片](https://www.youtube.com/watch?v=ROF2Nv_KjOM)　·　[下载原始提示词](https://github.com/by-hanbai/by-bai/releases/download/vol-006/minimax-m4.md)
+[在 B 站观看](https://www.bilibili.com/video/BV1cVkszfETq/)　·　[观看参考片](https://www.youtube.com/watch?v=ROF2Nv_KjOM)　·　[下载原始提示词](https://github.com/hi-bai/by-bai/releases/download/vol-006/minimax-m4.md)
 
 以下是制作时的原文。文中提到的「同目录」指当时的本地工程，参考片可从上方打开。
 
@@ -14,4 +14,4 @@
 
 请交付一支清晰、可直接播放的高清片。成片放在桌面「MiniMax M4」文件夹，制作中的素材、工程文件、临时文件和副本也都留在这个文件夹内。
 
-[返回本期目录](https://github.com/by-hanbai/by-bai/tree/main/editions/2026-12)
+[返回本期目录](https://github.com/hi-bai/by-bai/tree/main/editions/2026-12)
