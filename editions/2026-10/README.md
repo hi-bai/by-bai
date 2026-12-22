@@ -14,7 +14,7 @@
 
 **读完国家关于 AI 与就业的 18 条意见，我想聊聊我们这一代人的未来**
 
-10.26　·　[PDF · 8 页](https://github.com/by-hanbai/by-bai/releases/download/vol-004/20261026-jobs.pdf)　·　[B 站](https://www.bilibili.com/video/BV1XCCjzFExF/)　·　[抖音](https://www.douyin.com/video/7717622534140710171)
+10.26　·　[PDF · 8 页](https://github.com/by-hanbai/by-bai/releases/download/vol-004/20261026-jobs.pdf)　·　[在 B 站观看](https://www.bilibili.com/video/BV1XCCjzFExF/)
 
 **我把电脑交给了 AI，一周时间，从天书课件，到期中的 81 分**
 

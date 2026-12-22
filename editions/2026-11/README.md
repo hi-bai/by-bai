@@ -18,7 +18,7 @@
 
 **我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说**
 
-11.29　·　[PDF · 6 页](https://github.com/by-hanbai/by-bai/releases/download/vol-005/20261129-4933.pdf)　·　[B 站](https://www.bilibili.com/video/BV19ykvz7EDr/)　·　[抖音](https://www.douyin.com/video/7714695412061343002)
+11.29　·　[PDF · 6 页](https://github.com/by-hanbai/by-bai/releases/download/vol-005/20261129-4933.pdf)　·　[在 B 站观看](https://www.bilibili.com/video/BV19ykvz7EDr/)
 
 ---
 

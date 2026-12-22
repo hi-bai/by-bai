@@ -1,8 +1,9 @@
-.DS_Store
-__pycache__/
-*.part
-*.mp4
-*.mp4.[0-9]*
-*.zip
-*.pdf
-.env*
+# 收录目录、创作手记与静态插图。PDF 和图文包通过 Releases 提供。
+*
+!*/
+!.gitignore
+!README.md
+!editions/*/*.md
+!editions/*/*.jpg
+!editions/*/*.png
+!editions/*/*.webp
