@@ -20,6 +20,8 @@
 
 <a href="https://www.bilibili.com/video/BV19ykvz7EDr/" title="在 B 站看《奇星图志》创作视频"><img height="34" src="editions/press/video.svg" alt="在 B 站看《奇星图志》创作视频"></a>&nbsp;&nbsp;<a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/20261129-4933.pdf" title="下载《奇星图志》创作手记 PDF，6 页"><img height="34" src="editions/press/story.svg" alt="下载《奇星图志》创作手记 PDF，6 页"></a><br clear="right">
 
+<strong>原书 PDF</strong>　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Book_1.pdf" title="下载《边境星带》 · The Outer Rim · 400 页">卷一</a> · <a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Book_2.pdf" title="下载《生息之海》 · Seas of Genesis · 406 页">卷二</a> · <a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Book_3.pdf" title="下载《失落星港》 · Harbors of Dust · 412 页">卷三</a> · <a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Book_4.pdf" title="下载《深空裂隙》 · The Dark Crossing · 381 页">卷四</a> · <a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Book_5.pdf" title="下载《宇宙明信片》 · World 150 · 400 页">卷五</a>
+
 <picture><img align="right" width="19%" src="editions/2026-12/no-map.jpg" alt="《不在任何地图上》片名画面"></picture><picture><source media="(max-width: 455px)" srcset="editions/press/film-small.svg"><img src="editions/press/film.svg" height="32" alt="不在任何地图上 · 实验短片"></picture>
 
 如果让 AI 给自己拍广告，它会怎么介绍自己？我给了 MiniMax M4 一段提示词和一支参考片，它交回了这部 **46 秒** 的短片。
