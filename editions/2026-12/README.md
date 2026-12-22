@@ -6,7 +6,7 @@
 
 > 这几天，为了应付港大的期末考试，我一直在让 AI 教我怎么在没有 AI 的情况下做数学题。
 
-**数学家可能退场，数学却将重塑文明**<br>12.11　[下载 PDF](https://github.com/hi-bai/by-bai/releases/download/vol-006/20261211-maths.pdf) · 6 页　[B 站视频](https://www.bilibili.com/video/BV1xVUfzEEmk/)
+**数学家可能退场，数学却将重塑文明**<br>12.21　[下载 PDF](https://github.com/hi-bai/by-bai/releases/download/vol-006/20261211-maths.pdf) · 6 页　[B 站视频](https://www.bilibili.com/video/BV1xVUfzEEmk/)
 
 **如果有一天，抖音里全是 AI**<br>12.06　[下载 PDF](https://github.com/hi-bai/by-bai/releases/download/vol-006/20261206-douyin.pdf) · 9 页　[B 站视频](https://www.bilibili.com/video/BV1fMkRzCESK/)
 
