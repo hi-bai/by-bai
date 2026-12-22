@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="126" height="62" viewBox="0 0 126 62"><title>我们这一代</title><style>
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="62" viewBox="0 0 114 62"><title>我们这一代</title><style>
 :root{--ink:#121d1b;--jade:#124b3f;--pine:#174d45;--mist:#dfece5;--sea:#94b4ab;--paper:#fff;--bronze:#8c5722;--navy:#142336;--accent:#255680}
 @media(prefers-color-scheme:dark){
 :root{--ink:#f8f6f0;--jade:#97d7bf;--pine:#a2cfbf;--mist:#192f34;--sea:#49756e;--paper:#0d1117;--bronze:#e3b879;--navy:#e5edf7;--accent:#82badf}}
 text{font:600 14px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
-</style><g transform="translate(18 0)"><text x="0" y="24" text-anchor="start" fill="var(--ink)" style="font-size:16.5px;font-weight:600">我们这一代</text><text x="61" y="47" text-anchor="start" fill="var(--jade)" style="font-size:13px;font-weight:450">8 页</text><g transform="translate(0 34)"><path stroke="var(--jade)" fill="none" stroke-width="1.7" d="M8 0v10M4 7l4 4 4-4M1 10v4h14v-4"/></g><text x="22" y="47" text-anchor="start" fill="var(--jade)" style="font-size:14px;font-weight:600">PDF</text><path stroke="var(--sea)" opacity=".65" d="M0 61H108"/></g></svg>
+</style><text x="6" y="24" text-anchor="start" fill="var(--ink)" style="font-size:16.5px;font-weight:600">我们这一代</text><text x="64" y="47" text-anchor="start" fill="var(--jade)" style="font-size:13px;font-weight:450">8 页</text><g transform="translate(6 34)"><path stroke="var(--jade)" fill="none" stroke-width="1.7" d="M8 0v10M4 7l4 4 4-4M1 10v4h14v-4"/></g><text x="28" y="47" text-anchor="start" fill="var(--jade)" style="font-size:14px;font-weight:600">PDF</text><path stroke="var(--sea)" opacity=".65" d="M6 61H114"/></svg>
