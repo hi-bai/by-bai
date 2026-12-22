@@ -2,7 +2,7 @@
 
 <picture><source media="(max-width: 640px)" srcset="editions/press/bai-small.svg"><img src="editions/press/bai.svg" width="100%" alt="水木玄白 · By Bai　去世界里寻找时代的答案。"></picture>
 
-香港大学人工智能理学硕士，个人创作者。关注 AI 的发展，探索 AI 的应用。
+香港大学人工智能理学硕士，个人创作者。关注 AI 的发展，探索 AI 的应用。 <a href="https://by-bai.com/">个人网站 ↗</a>
 
 <a href="https://raw.githubusercontent.com/hi-bai/by-bai/main/editions/press/wechat.png" title="打开水木玄白的公众号二维码"><picture><source media="(max-width: 555px)" srcset="editions/press/follow-wechat-small.svg"><img src="editions/press/follow-wechat.svg" alt="打开水木玄白的公众号二维码"></picture></a> <a href="https://raw.githubusercontent.com/hi-bai/by-bai/main/editions/press/channels.jpg" title="打开水木玄白的视频号二维码"><picture><source media="(max-width: 555px)" srcset="editions/press/follow-channels-small.svg"><img src="editions/press/follow-channels.svg" alt="打开水木玄白的视频号二维码"></picture></a> <a href="https://space.bilibili.com/478994306" title="水木玄白的B 站主页"><picture><source media="(max-width: 555px)" srcset="editions/press/follow-bili-small.svg"><img src="editions/press/follow-bili.svg" alt="水木玄白的B 站主页"></picture></a> <a href="https://www.douyin.com/user/MS4wLjABAAAA9pZ5l9tr7Po_6zHDu0UzDI1r75GROGhL_dEaY8PlJBM" title="水木玄白的抖音主页"><picture><source media="(max-width: 555px)" srcset="editions/press/follow-douyin-small.svg"><img src="editions/press/follow-douyin.svg" alt="水木玄白的抖音主页"></picture></a> <a href="https://www.xiaohongshu.com/user/profile/5dbe58f1000000000100aba5" title="水木玄白的小红书主页"><picture><source media="(max-width: 555px)" srcset="editions/press/follow-red-small.svg"><img src="editions/press/follow-red.svg" alt="水木玄白的小红书主页"></picture></a>
 
