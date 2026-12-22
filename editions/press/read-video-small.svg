@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="56"><title>视频</title><style>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="50"><title>视频</title><style>
 :root{--ink:#121d1b;--jade:#124b3f;--pine:#174d45;--mist:#dfece5;--sea:#94b4ab;--paper:#fff;--bronze:#8c5722;--navy:#142336;--accent:#255680}
 @media(prefers-color-scheme:dark){
 :root{--ink:#f8f6f0;--jade:#97d7bf;--pine:#a2cfbf;--mist:#192f34;--sea:#49756e;--paper:#0d1117;--bronze:#e3b879;--navy:#e5edf7;--accent:#82badf}}
 text{font:600 14px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
-</style><g style="transform:translateX(50%)"><g transform="translate(-10 8)"><path d="M3 3h14q2 0 2 2v10q0 2-2 2H3q-2 0-2-2V5q0-2 2-2ZM6 0l3 3m5-3-3 3M6 8v4m8-4v4" fill="none" stroke="var(--accent)" stroke-width="1.6"/></g></g><text x="50%" y="44" text-anchor="middle" fill="var(--accent)" style="font-size:12px;font-weight:400">视频</text><line x1="5" x2="100%" y1="55" y2="55" transform="translate(-5 0)" stroke="var(--sea)" opacity=".55"/></svg>
+</style><g style="transform:translateX(50%)"><g transform="translate(-10 6)"><path d="M3 3h14q2 0 2 2v10q0 2-2 2H3q-2 0-2-2V5q0-2 2-2ZM6 0l3 3m5-3-3 3M6 8v4m8-4v4" fill="none" stroke="var(--accent)" stroke-width="1.6"/></g></g><text x="50%" y="41" text-anchor="middle" fill="var(--accent)" style="font-size:12px;font-weight:600">视频</text><line x1="5" x2="100%" y1="49" y2="49" transform="translate(-5 0)" stroke="var(--sea)" opacity=".55"/></svg>
