@@ -4,7 +4,7 @@
 
 > 平时在学校和求职的讨论里，听得最多、也最让人心里发毛的一个问题就是：AI 到底要替代谁？
 
-[下载整期 ZIP · 22.0 MB](https://github.com/by-hanbai/by-bai/releases/download/vol-004/by-bai-2026-10.zip)　·　[全部月刊](../../README.md)
+[下载整期 ZIP · 22.0 MB](https://github.com/by-hanbai/by-bai/releases/download/vol-004/by-bai-2026-10.zip)　·　[全部月刊](https://github.com/by-hanbai/by-bai)
 
 <p align="left">
   <img src="cover.jpg" width="234" alt="我们这一代月刊封面">
@@ -42,4 +42,4 @@
 
 ---
 
-[上一期《机器如何行动》](../2026-09/)　·　[下一期《AI 产业政策观察》](../2026-11/)
+[上一期《机器如何行动》](https://github.com/by-hanbai/by-bai/tree/main/editions/2026-09)　·　[下一期《AI 产业政策观察》](https://github.com/by-hanbai/by-bai/tree/main/editions/2026-11)

@@ -4,7 +4,7 @@
 
 > 就是这些资料实在太散了！每次查都得翻不少政府网站。我就想着，能不能干脆自己做个网站，把这些东西都放到一起？
 
-[下载整期 ZIP · 14.7 MB](https://github.com/by-hanbai/by-bai/releases/download/vol-005/by-bai-2026-11.zip)　·　[全部月刊](../../README.md)
+[下载整期 ZIP · 14.7 MB](https://github.com/by-hanbai/by-bai/releases/download/vol-005/by-bai-2026-11.zip)　·　[全部月刊](https://github.com/by-hanbai/by-bai)
 
 <p align="left">
   <img src="cover.jpg" width="234" alt="AI 产业政策观察月刊封面">
@@ -22,4 +22,4 @@
 
 ---
 
-[上一期《我们这一代》](../2026-10/)　·　[下一期《数学与文明》](../2026-12/)
+[上一期《我们这一代》](https://github.com/by-hanbai/by-bai/tree/main/editions/2026-10)　·　[下一期《数学与文明》](https://github.com/by-hanbai/by-bai/tree/main/editions/2026-12)

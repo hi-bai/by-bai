@@ -4,7 +4,7 @@
 
 > 工业机械臂已经存在很多年。既然如此，机器为什么一定要长出两条腿？为什么还要做出五根手指，甚至给它一张脸？
 
-[下载整期 ZIP · 75.8 MB](https://github.com/by-hanbai/by-bai/releases/download/vol-003/by-bai-2026-09.zip)　·　[全部月刊](../../README.md)
+[下载整期 ZIP · 75.8 MB](https://github.com/by-hanbai/by-bai/releases/download/vol-003/by-bai-2026-09.zip)　·　[全部月刊](https://github.com/by-hanbai/by-bai)
 
 <p align="left">
   <img src="cover.jpg" width="234" alt="机器如何行动月刊封面">
@@ -38,4 +38,4 @@
 
 ---
 
-[上一期《初到香港》](../2026-08/)　·　[下一期《我们这一代》](../2026-10/)
+[上一期《初到香港》](https://github.com/by-hanbai/by-bai/tree/main/editions/2026-08)　·　[下一期《我们这一代》](https://github.com/by-hanbai/by-bai/tree/main/editions/2026-10)

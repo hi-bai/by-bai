@@ -14,4 +14,4 @@
 
 请交付一支清晰、可直接播放的高清片。成片放在桌面「MiniMax M4」文件夹，制作中的素材、工程文件、临时文件和副本也都留在这个文件夹内。
 
-[返回本期目录](README.md)
+[返回本期目录](https://github.com/by-hanbai/by-bai/tree/main/editions/2026-12)
