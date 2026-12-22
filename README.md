@@ -2,6 +2,8 @@
 
 我把平日的所见所想写下来，有时也拍成视频。点封面可以翻到那个月，文章有独立的 PDF，短片附在当期。
 
+[按期下载](https://github.com/by-hanbai/by-bai/releases)　·　[关于我](https://github.com/by-hanbai)　·　[写信给我](mailto:hbwang0402@163.com)
+
 <p>
   <a href="editions/2026-12/"><img src="editions/2026-12/cover.jpg" alt="2026 年 12 月刊《数学与文明》" width="31%"></a>
   <a href="editions/2026-11/"><img src="editions/2026-11/cover.jpg" alt="2026 年 11 月刊《AI 产业政策观察》" width="31%"></a>
@@ -25,13 +27,13 @@
 ## 按月查找
 
 - [2026 年 12 月　数学与文明](editions/2026-12/)　3 篇、1 部短片
-- [2026 年 11 月　AI 产业政策观察](editions/2026-11/)　2 篇
-- [2026 年 10 月　我们这一代](editions/2026-10/)　7 篇
+- [2026 年 11 月　AI 产业政策观察](editions/2026-11/)　2 篇　[下载本期](https://github.com/by-hanbai/by-bai/releases/download/vol-005/by-bai-2026-11.zip)
+- [2026 年 10 月　我们这一代](editions/2026-10/)　7 篇　[下载本期](https://github.com/by-hanbai/by-bai/releases/download/vol-004/by-bai-2026-10.zip)
 - [2026 年 9 月　机器如何行动](editions/2026-09/)　6 篇
-- [2026 年 8 月　初到香港](editions/2026-08/)　1 篇
-- [2025 年 3 月　大模型的三层结构](editions/2025-03/)　1 篇
+- [2026 年 8 月　初到香港](editions/2026-08/)　1 篇　[下载本期](https://github.com/by-hanbai/by-bai/releases/download/vol-002/by-bai-2026-08.zip)
+- [2025 年 3 月　大模型的三层结构](editions/2025-03/)　1 篇　[下载本期](https://github.com/by-hanbai/by-bai/releases/download/vol-001/by-bai-2025-03.zip)
 
-整期压缩包包含当期封面和文章 PDF，视频单独下载。每篇文章以网站收录的日期归档。
+整期压缩包包含封面和文章 PDF。视频可在对应篇目下观看，附有原片的短片可单独下载。
 
 ---
 

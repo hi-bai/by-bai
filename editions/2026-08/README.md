@@ -4,7 +4,7 @@
 
 > 事情从一通打到香港手机号的电话开始。
 
-[全部月刊](../../README.md)
+[整期图文下载（ZIP，7.2 MB）](https://github.com/by-hanbai/by-bai/releases/download/vol-002/by-bai-2026-08.zip)　·　[全部附件](https://github.com/by-hanbai/by-bai/releases/tag/vol-002)　·　[全部月刊](../../README.md)
 
 <p align="left">
   <img src="cover.jpg" width="234" alt="初到香港月刊封面">
@@ -14,7 +14,7 @@
 
 **在香港险些被骗之后，我开始重新理解诈骗**
 
-08.31
+08.31　·　[PDF · 11 页](https://github.com/by-hanbai/by-bai/releases/download/vol-002/20260831-hong-kong.pdf)
 
 ---
 
