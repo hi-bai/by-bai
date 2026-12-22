@@ -8,3 +8,5 @@
 !editions/*/*.png
 !editions/*/*.webp
 !editions/press/*.svg
+!editions/press/RemixIcon-LICENSE.txt
+!editions/press/SimpleIcons-LICENSE.txt
