@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>独立短片</title><style>
+:root{--ink:#121d1b;--jade:#124b3f;--pine:#174d45;--mist:#dfece5;--sea:#94b4ab;--paper:#fff;--bronze:#8c5722;--navy:#142336;--accent:#255680}
+@media(prefers-color-scheme:dark){
+:root{--ink:#f8f6f0;--jade:#97d7bf;--pine:#a2cfbf;--mist:#192f34;--sea:#49756e;--paper:#0d1117;--bronze:#e3b879;--navy:#e5edf7;--accent:#82badf}}
+text{font:600 14px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+</style><g transform="translate(2 3)"><path d="M3 3h14q2 0 2 2v10q0 2-2 2H3q-2 0-2-2V5q0-2 2-2ZM6 0l3 3m5-3-3 3M6 8v4m8-4v4" fill="none" stroke="var(--accent)" stroke-width="1.6"/></g></svg>

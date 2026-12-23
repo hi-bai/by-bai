@@ -12,10 +12,11 @@
 
 **AI 正在改变人类文明的基础**<br>12.03　[下载 PDF](https://github.com/hi-bai/by-bai/releases/download/vol-006/20261203-civilization.pdf) · 5 页　[B 站视频](https://www.bilibili.com/video/BV1ctCTzJE6r/)
 
----
+<details>
+<summary><strong>独立短片 · 2 部</strong></summary>
 
-<img align="right" src="no-map.jpg" width="22%" alt="《不在任何地图上》剧照">
+**《静海通信 MARE · 静界》**<br>12.24　[B 站视频](https://www.bilibili.com/video/BV1aUUQz3ECQ/)　[下载提示词](https://github.com/hi-bai/by-bai/releases/download/vol-006/20261224-film-e602d6aa10b19b6e-aaa04b129673.md)
 
-**短片《不在任何地图上》**<br>我让 MiniMax M4 为自己拍一支 46 秒的宣传片。分镜、画面和声音都由它决定。
+**《不在任何地图上》**<br>12.04　[B 站视频](https://www.bilibili.com/video/BV1cVkszfETq/)　[下载提示词](https://github.com/hi-bai/by-bai/releases/download/vol-006/minimax-m4.md)
 
-12.04　[B 站视频](https://www.bilibili.com/video/BV1cVkszfETq/)　[下载提示词](https://github.com/hi-bai/by-bai/releases/download/vol-006/minimax-m4.md)
+</details>

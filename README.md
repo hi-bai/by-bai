@@ -23,12 +23,6 @@
 
 <p><a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Book_1.pdf" title="下载第 1 册《边境星带》PDF · The Outer Rim · 400 页"><img src="editions/press/read-atlas-book-1.svg" width="20%" alt="下载第 1 册《边境星带》PDF · The Outer Rim · 400 页"></a><a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Book_2.pdf" title="下载第 2 册《生息之海》PDF · Seas of Genesis · 406 页"><img src="editions/press/read-atlas-book-2.svg" width="20%" alt="下载第 2 册《生息之海》PDF · Seas of Genesis · 406 页"></a><a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Book_3.pdf" title="下载第 3 册《失落星港》PDF · Harbors of Dust · 412 页"><img src="editions/press/read-atlas-book-3.svg" width="20%" alt="下载第 3 册《失落星港》PDF · Harbors of Dust · 412 页"></a><a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Book_4.pdf" title="下载第 4 册《深空裂隙》PDF · The Dark Crossing · 381 页"><img src="editions/press/read-atlas-book-4.svg" width="20%" alt="下载第 4 册《深空裂隙》PDF · The Dark Crossing · 381 页"></a><a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Book_5.pdf" title="下载第 5 册《宇宙明信片》PDF · World 150 · 400 页"><img src="editions/press/read-atlas-book-5.svg" width="20%" alt="下载第 5 册《宇宙明信片》PDF · World 150 · 400 页"></a></p>
 
-<picture><img align="right" width="19%" src="editions/2026-12/no-map.jpg" alt="《不在任何地图上》片名画面"></picture><picture><source media="(max-width: 455px)" srcset="editions/press/film-small.svg"><img src="editions/press/film.svg" height="32" alt="不在任何地图上 · 实验短片"></picture>
-
-如果让 AI 给自己拍广告，它会怎么介绍自己？我给了 MiniMax M4 一段提示词和一支参考片，它交回了这部 **46 秒** 的短片。
-
-<a href="https://www.bilibili.com/video/BV1cVkszfETq/" title="在 B 站看短片《不在任何地图上》"><img height="34" src="editions/press/watch.svg" alt="在 B 站看短片《不在任何地图上》"></a>&nbsp;&nbsp;<a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/minimax-m4.md" title="下载短片原始提示词 Markdown"><img height="34" src="editions/press/prompt.svg" alt="下载短片原始提示词 Markdown"></a><br clear="right">
-
 <h2><picture><img align="absmiddle" src="editions/press/writing.svg" height="24" alt=""></picture>文章与视频</h2>
 
 <details>
@@ -63,6 +57,13 @@
 <summary><picture><source media="(min-width: 1150px)" srcset="editions/press/read-count-letter-wide.svg"><img align="right" height="24" src="editions/press/read-count-letter.svg" alt="3 篇"></picture><strong><picture><img align="absmiddle" src="editions/press/letter.svg" height="22" alt=""></picture> 个人随笔</strong></summary>
 
 <p><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261016-myself.pdf" title="下载《100关注了，我想认真介绍一下自己》PDF，3 页"><picture><source media="(max-width: 711px), (min-width: 768px) and (max-width: 1055px)" srcset="editions/press/read-myself-small.svg"><img src="editions/press/read-myself.svg" width="50%" alt="下载《100关注了，我想认真介绍一下自己》PDF，3 页"></picture></a><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261013-gpt35.pdf" title="下载《GPT-3.5 退场前十天，我回去和它说了声再见》PDF，10 页"><picture><source media="(max-width: 711px), (min-width: 768px) and (max-width: 1055px)" srcset="editions/press/read-gpt35-small.svg"><img src="editions/press/read-gpt35.svg" width="50%" alt="下载《GPT-3.5 退场前十天，我回去和它说了声再见》PDF，10 页"></picture></a><br><a href="https://github.com/hi-bai/by-bai/releases/download/vol-002/20260831-hong-kong.pdf" title="下载《在香港险些被骗之后，我开始重新理解诈骗》PDF，11 页"><picture><source media="(max-width: 711px), (min-width: 768px) and (max-width: 1055px)" srcset="editions/press/read-hong-kong-small.svg"><img src="editions/press/read-hong-kong.svg" width="50%" alt="下载《在香港险些被骗之后，我开始重新理解诈骗》PDF，11 页"></picture></a></p>
+
+</details>
+
+<details>
+<summary><picture><source media="(min-width: 1150px)" srcset="editions/press/read-count-read-film-marker-wide.svg"><img align="right" height="24" src="editions/press/read-count-read-film-marker.svg" alt="2 部"></picture><strong><picture><img align="absmiddle" src="editions/press/read-film-marker.svg" height="22" alt=""></picture> 独立短片</strong></summary>
+
+<p><a href="https://www.bilibili.com/video/BV1aUUQz3ECQ/" title="在 B 站观看《静海通信 MARE · 静界》"><img src="editions/press/read-film_e602d6aa10b19b6e.svg" width="35%" alt="在 B 站观看《静海通信 MARE · 静界》"></a><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261224-film-e602d6aa10b19b6e-aaa04b129673.md" title="下载《静海通信 MARE · 静界》创作提示词"><img src="editions/press/read-film_prompt.svg" width="15%" alt="下载《静海通信 MARE · 静界》创作提示词"></a><a href="https://www.bilibili.com/video/BV1cVkszfETq/" title="在 B 站观看《不在任何地图上》"><img src="editions/press/read-film_35fbebbaf68c371d.svg" width="35%" alt="在 B 站观看《不在任何地图上》"></a><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/minimax-m4.md" title="下载《不在任何地图上》创作提示词"><img src="editions/press/read-film_prompt.svg" width="15%" alt="下载《不在任何地图上》创作提示词"></a></p>
 
 </details>
 
