@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="104">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="88">
 <title>下载《深空裂隙》 · The Dark Crossing · 381 页</title><style>
 :root{--ink:#121d1b;--jade:#124b3f;--pine:#174d45;--mist:#dfece5;--sea:#94b4ab;--paper:#fff;--bronze:#8c5722;--navy:#142336;--accent:#255680}
 @media(prefers-color-scheme:dark){
@@ -7,29 +7,28 @@ text{font:600 14px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif
 </style>
 <style>
 .row{display:none}
-.book{font:600 11px Georgia,serif;letter-spacing:1px;fill:var(--bronze)}
-.name{font-size:12px;font-weight:650;fill:var(--ink)}
+.book{font:600 10px Georgia,serif;letter-spacing:1px;fill:var(--bronze)}
+.name{font-size:12px;fill:var(--ink)}
 @media(prefers-color-scheme:dark){#cover rect{stroke:var(--bronze);opacity:.44}}
 @media(max-width:62px){.name{font-size:11px}}
-@media(min-width:78px){.name{font-size:14px}}
+@media(min-width:78px){.name{font-size:13px}}
 @media(min-width:136px){.row{display:inline}.stack{display:none}}
 @media(max-width:157px){.page{display:none}.row>g{transform:translateX(9px)}.row .name{font-size:13px}}
-@media(min-width:158px){.name{font-size:15px}}
 </style>
 <defs><g id="cover">
  <image width="257" height="384" xlink:href="data:image/webp;base64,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"/>
  <rect x="2" y="2" width="253" height="380" stroke-width="4" fill="none"/>
 </g></defs>
 <g class="row" style="transform:translateX(50%)"><g>
- <use xlink:href="#cover" transform="translate(-74 11) scale(.213)"/>
- <text class="book" x="-8" y="30">BOOK IV</text>
- <text class="name" x="-8" y="55">深空裂隙</text>
- <g transform="translate(-8 66) scale(.82)"><path stroke="var(--jade)" fill="none" stroke-width="1.7" d="M8 0v10M4 7l4 4 4-4M1 10v4h14v-4"/></g>
- <text x="9" y="77" text-anchor="start" fill="var(--jade)" style="font-size:12px;font-weight:600">PDF</text><g class="page"><text x="40" y="77" text-anchor="start" fill="var(--jade)" style="font-size:11px;font-weight:500">381 页</text></g>
+ <use xlink:href="#cover" transform="translate(-70 10) scale(.169)"/>
+ <text class="book" x="-15" y="24">BOOK IV</text>
+ <text class="name" x="-15" y="46">深空裂隙</text>
+ <g transform="translate(-15 56) scale(.82)"><path stroke="var(--jade)" fill="none" stroke-width="1.7" d="M8 0v10M4 7l4 4 4-4M1 10v4h14v-4"/></g>
+ <text x="2" y="67" text-anchor="start" fill="var(--jade)" style="font-size:12px;font-weight:600">PDF</text><g class="page"><text x="33" y="67" text-anchor="start" fill="var(--jade)" style="font-size:11px;font-weight:500">381 页</text></g>
 </g></g>
 <g class="stack" style="transform:translateX(50%)">
- <use xlink:href="#cover" transform="translate(-21 1) scale(.164)"/>
- <text class="name" text-anchor="middle" y="81">深空裂隙</text>
- <g transform="translate(-18 89) scale(.76)"><path stroke="var(--jade)" fill="none" stroke-width="1.7" d="M8 0v10M4 7l4 4 4-4M1 10v4h14v-4"/></g><text x="-2" y="100" text-anchor="start" fill="var(--jade)" style="font-size:11.5px;font-weight:600">PDF</text>
+ <use xlink:href="#cover" transform="translate(-17 1) scale(.132)"/>
+ <text class="name" text-anchor="middle" y="66">深空裂隙</text>
+ <g transform="translate(-18 73) scale(.76)"><path stroke="var(--jade)" fill="none" stroke-width="1.7" d="M8 0v10M4 7l4 4 4-4M1 10v4h14v-4"/></g><text x="-2" y="84" text-anchor="start" fill="var(--jade)" style="font-size:11.5px;font-weight:600">PDF</text>
 </g>
 </svg>

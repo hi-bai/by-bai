@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="104">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="88">
 <title>下载《失落星港》 · Harbors of Dust · 412 页</title><style>
 :root{--ink:#121d1b;--jade:#124b3f;--pine:#174d45;--mist:#dfece5;--sea:#94b4ab;--paper:#fff;--bronze:#8c5722;--navy:#142336;--accent:#255680}
 @media(prefers-color-scheme:dark){
@@ -7,29 +7,28 @@ text{font:600 14px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif
 </style>
 <style>
 .row{display:none}
-.book{font:600 11px Georgia,serif;letter-spacing:1px;fill:var(--bronze)}
-.name{font-size:12px;font-weight:650;fill:var(--ink)}
+.book{font:600 10px Georgia,serif;letter-spacing:1px;fill:var(--bronze)}
+.name{font-size:12px;fill:var(--ink)}
 @media(prefers-color-scheme:dark){#cover rect{stroke:var(--bronze);opacity:.44}}
 @media(max-width:62px){.name{font-size:11px}}
-@media(min-width:78px){.name{font-size:14px}}
+@media(min-width:78px){.name{font-size:13px}}
 @media(min-width:136px){.row{display:inline}.stack{display:none}}
 @media(max-width:157px){.page{display:none}.row>g{transform:translateX(9px)}.row .name{font-size:13px}}
-@media(min-width:158px){.name{font-size:15px}}
 </style>
 <defs><g id="cover">
  <image width="257" height="384" xlink:href="data:image/webp;base64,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"/>
  <rect x="2" y="2" width="253" height="380" stroke-width="4" fill="none"/>
 </g></defs>
 <g class="row" style="transform:translateX(50%)"><g>
- <use xlink:href="#cover" transform="translate(-74 11) scale(.213)"/>
- <text class="book" x="-8" y="30">BOOK III</text>
- <text class="name" x="-8" y="55">失落星港</text>
- <g transform="translate(-8 66) scale(.82)"><path stroke="var(--jade)" fill="none" stroke-width="1.7" d="M8 0v10M4 7l4 4 4-4M1 10v4h14v-4"/></g>
- <text x="9" y="77" text-anchor="start" fill="var(--jade)" style="font-size:12px;font-weight:600">PDF</text><g class="page"><text x="40" y="77" text-anchor="start" fill="var(--jade)" style="font-size:11px;font-weight:500">412 页</text></g>
+ <use xlink:href="#cover" transform="translate(-70 10) scale(.169)"/>
+ <text class="book" x="-15" y="24">BOOK III</text>
+ <text class="name" x="-15" y="46">失落星港</text>
+ <g transform="translate(-15 56) scale(.82)"><path stroke="var(--jade)" fill="none" stroke-width="1.7" d="M8 0v10M4 7l4 4 4-4M1 10v4h14v-4"/></g>
+ <text x="2" y="67" text-anchor="start" fill="var(--jade)" style="font-size:12px;font-weight:600">PDF</text><g class="page"><text x="33" y="67" text-anchor="start" fill="var(--jade)" style="font-size:11px;font-weight:500">412 页</text></g>
 </g></g>
 <g class="stack" style="transform:translateX(50%)">
- <use xlink:href="#cover" transform="translate(-21 1) scale(.164)"/>
- <text class="name" text-anchor="middle" y="81">失落星港</text>
- <g transform="translate(-18 89) scale(.76)"><path stroke="var(--jade)" fill="none" stroke-width="1.7" d="M8 0v10M4 7l4 4 4-4M1 10v4h14v-4"/></g><text x="-2" y="100" text-anchor="start" fill="var(--jade)" style="font-size:11.5px;font-weight:600">PDF</text>
+ <use xlink:href="#cover" transform="translate(-17 1) scale(.132)"/>
+ <text class="name" text-anchor="middle" y="66">失落星港</text>
+ <g transform="translate(-18 73) scale(.76)"><path stroke="var(--jade)" fill="none" stroke-width="1.7" d="M8 0v10M4 7l4 4 4-4M1 10v4h14v-4"/></g><text x="-2" y="84" text-anchor="start" fill="var(--jade)" style="font-size:11.5px;font-weight:600">PDF</text>
 </g>
 </svg>
