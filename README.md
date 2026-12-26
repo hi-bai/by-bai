@@ -6,16 +6,18 @@
 
 <a href="https://by-bai.com/" title="水木玄白的个人网站"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@ea23c5e8feecaf89d435256d43ed55c6aa132253/editions/press/read-mark-site.svg"> <strong>个人网站</strong></kbd></a> <a href="https://by-bai.com/assets/print/%E6%B0%B4%E6%9C%A8%E7%8E%84%E7%99%BD-%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7.png" title="打开水木玄白的公众号二维码"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-wechat.svg"> <strong>公众号</strong></kbd></a> <a href="https://by-bai.com/assets/print/%E6%B0%B4%E6%9C%A8%E7%8E%84%E7%99%BD-%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%91%E5%8F%B7.jpg" title="打开水木玄白的视频号二维码"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-channels.svg"> <strong>视频号</strong></kbd></a>　<a href="https://space.bilibili.com/478994306" title="水木玄白的B 站主页"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-bili.svg"> <strong>B 站</strong></kbd></a> <a href="https://www.douyin.com/user/MS4wLjABAAAA9pZ5l9tr7Po_6zHDu0UzDI1r75GROGhL_dEaY8PlJBM" title="水木玄白的抖音主页"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-douyin.svg"> <strong>抖音</strong></kbd></a> <a href="https://www.xiaohongshu.com/user/profile/5dbe58f1000000000100aba5" title="水木玄白的小红书主页"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-red.svg"> <strong>小红书</strong></kbd></a>
 
-<picture><img align="right" width="16%" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-screen.svg" alt=""></picture><picture><source media="(max-width: 455px)" srcset="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/aiact-small.svg"><img align="absmiddle" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/aiact.svg" alt=""></picture>
-
-谁在给 AI 企业发补贴？钱给了谁？<br>我做了 AIACT，把 **235 个官方来源** 的政策和近 **7000 家机构** 的档案放在了一起。
-
-<a href="https://aiactlib.com/" title="访问 AIACT">访问 AIACT</a>　·　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/20261127-aiact.pdf" title="下载 AIACT 开发手记 PDF，18 页">开发手记 PDF 下⁠载</a><br clear="right">
+<table>
+<tr><td width="920" colspan="2">
+<p><picture><img align="right" width="14%" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-screen.svg" alt=""></picture><picture><source media="(max-width: 455px)" srcset="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/aiact-small.svg"><img align="absmiddle" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/aiact.svg" alt=""></picture></p>
+<p>谁在发 AI 补贴？发给了谁？<br>我做了 AIACT，把 <strong>235 个官方来源</strong> 的政策和近 <strong>7000 家机构</strong> 的档案放在了一起。</p>
+</td></tr>
+<tr><td align="center" width="48%"><a href="https://aiactlib.com/" title="访问 AIACT">访问 AIACT</a></td><td align="center" width="52%"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/20261127-aiact.pdf" title="下载 AIACT 开发手记 PDF，18 页">开发手记 PDF</a></td></tr>
+</table>
 
 <h2>文章与视频</h2>
 
 <details>
-<summary><strong>AI 与我们这一代</strong> · 4 篇</summary>
+<summary><strong>AI 与我们这一代</strong>  ┈┈┈┈ 4 篇</summary>
 
 <table>
 <tr><td width="920"><strong title="数学家可能退场，数学却将重塑文明">数学与文明</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1xVUfzEEmk/" title="在 B 站观看《数学家可能退场，数学却将重塑文明》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261211-maths.pdf" title="下载《数学家可能退场，数学却将重塑文明》PDF，6 页">PDF 下⁠载</a></td></tr>
@@ -27,7 +29,7 @@
 </details>
 
 <details>
-<summary><strong>在现场</strong> · 4 篇</summary>
+<summary><strong>在现场</strong>   ┈┈┈┈┈┈┈┈ 4 篇</summary>
 
 <table>
 <tr><td width="920" colspan="2"><strong title="曹德旺港大对话实录：100亿办大学、美国工厂、不愿赚的钱">曹德旺港大对话录</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261012-education.pdf" title="下载《曹德旺港大对话实录：100亿办大学、美国工厂、不愿赚的钱》PDF，6 页">PDF 下⁠载</a></td></tr>
@@ -39,7 +41,7 @@
 </details>
 
 <details>
-<summary><strong>和 AI 一起做事</strong> · 5 篇</summary>
+<summary><strong>和 AI 一起做事</strong> ┈┈┈┈┈ 5 篇</summary>
 
 <table>
 <tr><td width="920"><strong title="英文科幻小说 · 我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说">奇星图志</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV19ykvz7EDr/" title="在 B 站观看《我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Complete.pdf" title="下载《奇星图志》全册 PDF，含创作手记，共 2,005 页">全册 PDF 下⁠载</a></td></tr>
@@ -52,7 +54,7 @@
 </details>
 
 <details>
-<summary><strong>产业与人物</strong> · 3 篇</summary>
+<summary><strong>产业与人物</strong>   ┈┈┈┈┈┈ 3 篇</summary>
 
 <table>
 <tr><td width="920" colspan="2"><strong title="我把孙宇晨和邵艾伦4小时22分钟的播客，从6.8万字浓缩成了这一篇">孙宇晨与邵艾伦长谈</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261010-podcast.pdf" title="下载《我把孙宇晨和邵艾伦4小时22分钟的播客，从6.8万字浓缩成了这一篇》PDF，20 页">PDF 下⁠载</a></td></tr>
@@ -63,7 +65,7 @@
 </details>
 
 <details>
-<summary><strong>个人随笔</strong> · 3 篇</summary>
+<summary><strong>个人随笔</strong>   ┈┈┈┈┈┈┈ 3 篇</summary>
 
 <table>
 <tr><td width="920" colspan="2"><strong title="100关注了，我想认真介绍一下自己">写给一百位朋友</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261016-myself.pdf" title="下载《100关注了，我想认真介绍一下自己》PDF，3 页">PDF 下⁠载</a></td></tr>
@@ -74,7 +76,7 @@
 </details>
 
 <details>
-<summary><strong>独立短片</strong> · 2 部</summary>
+<summary><strong>独立短片</strong>   ┈┈┈┈┈┈┈ 2 部</summary>
 
 <table>
 <tr><td width="920"><strong title="静海通信 MARE · 静界">静海⁠通⁠信</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1aUUQz3ECQ/" title="在 B 站观看《静海通信 MARE · 静界》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261224-film-e602d6aa10b19b6e-aaa04b129673.md" title="下载《静海通信 MARE · 静界》创作提示词">提⁠示⁠词</a></td></tr>
@@ -82,6 +84,10 @@
 </table>
 
 </details>
+
+<h2>Prompts &amp; Skills</h2>
+
+<a href="prompts/">浏览资料库</a>　·　<a href="https://by-bai.com/prompts/">在线使用</a>
 
 ---
 
