@@ -142,7 +142,7 @@
 <li><strong><a href="https://x.com/trq212/status/2005315279455142243">写代码前，先让 AI 采访我</a></strong> · Thariq<br>问清需求、边界和取舍，写成开发说明。</li>
 <li><strong><a href="https://x.com/bcherny/status/2017742741636321619">Claude Code 团队工作流</a></strong> · Boris Cherny<br>拆解团队如何规划、审查和验证代码。</li>
 <li><strong><a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">LLM Wiki 个人知识库</a></strong> · Andrej Karpathy<br>把阅读笔记整理成持续更新的知识库。</li>
-<li><strong><a href="https://baoyu.io/blog/llm-translation-better-idiom">三步意译法：去翻译腔</a></strong> · 宝玉<br>先直译，再审校，最后按中文习惯改写。</li>
+<li><strong><a href="https://baoyu.io/blog/prompt-engineering/translator-gpt-prompt-v2">三步意译法：去翻译腔</a></strong> · 宝玉<br>先直译，再审校，最后按中文习惯改写。</li>
 <li><strong><a href="https://github.com/anthropics/claude-cookbooks/blob/main/patterns/agents/prompts/citations_agent.md">引文与事实溯源核对</a></strong> · Anthropic<br>逐条核对关键结论，标明原文出处。</li>
 </ul>
 
