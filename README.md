@@ -85,9 +85,7 @@
 
 </details>
 
-<h2>Prompts &amp; Skills</h2>
-
-<a href="prompts/">浏览资料库</a>　·　<a href="https://by-bai.com/prompts/">在线使用</a>
+<p><strong>Prompts &amp; Skills</strong>  ┈┈  <a href="https://by-bai.com/prompts/">在线使用</a></p>
 
 ---
 
