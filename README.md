@@ -17,9 +17,10 @@
 <h2>文章与视频</h2>
 
 <details>
-<summary><strong>AI 与我们这一代</strong>  ┈┈┈┈ 4 篇</summary>
+<summary><strong>AI 与我们这一代</strong>  ┈┈┈┈ 5 篇</summary>
 
 <table>
+<tr><td width="920"><strong title="一代人有一代人的八换一">八换一</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV16ySazKEUv/" title="在 B 站观看《一代人有一代人的八换一》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261224-eight-for-one.pdf" title="下载《一代人有一代人的八换一》PDF，12 页">PDF 下⁠载</a></td></tr>
 <tr><td width="920"><strong title="数学家可能退场，数学却将重塑文明">数学与文明</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1xVUfzEEmk/" title="在 B 站观看《数学家可能退场，数学却将重塑文明》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261211-maths.pdf" title="下载《数学家可能退场，数学却将重塑文明》PDF，6 页">PDF 下⁠载</a></td></tr>
 <tr><td width="920"><strong title="如果有一天，抖音里全是 AI">抖音里的 AI</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1fMkRzCESK/" title="在 B 站观看《如果有一天，抖音里全是 AI》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261206-douyin.pdf" title="下载《如果有一天，抖音里全是 AI》PDF，9 页">PDF 下⁠载</a></td></tr>
 <tr><td width="920"><strong title="AI 正在改变人类文明的基础">文明的基础</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1ctCTzJE6r/" title="在 B 站观看《AI 正在改变人类文明的基础》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261203-civilization.pdf" title="下载《AI 正在改变人类文明的基础》PDF，5 页">PDF 下⁠载</a></td></tr>
