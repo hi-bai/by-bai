@@ -6,4 +6,4 @@
 
 > 事情从一通打到香港手机号的电话开始。
 
-**在香港险些被骗之后，我开始重新理解诈骗**<br>08.31　[下载 PDF](https://github.com/hi-bai/by-bai/releases/download/vol-002/20260831-hong-kong.pdf) · 11 页
+**在香港险些被骗之后，我开始重新理解诈骗**<br>08.31　[PDF 下载](https://github.com/hi-bai/by-bai/releases/download/vol-002/20260831-hong-kong.pdf) · 11 页
