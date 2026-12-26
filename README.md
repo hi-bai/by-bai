@@ -1,22 +1,21 @@
 <a name="works"></a>
 
-<strong><picture><source media="(max-width: 640px)" srcset="editions/press/bai-small.svg"><img src="editions/press/bai.svg" width="100%" alt="水木玄白 · By Bai　去世界里寻找时代的答案。"></picture></strong>
+<strong><picture><source media="(max-width: 640px)" srcset="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/bai-small.svg"><img src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/bai.svg" width="100%" alt="" title="水木玄白 · By Bai　去世界里寻找时代的答案。"></picture></strong>
 
-<strong>香港大学人工智能理学硕士，个人创作者。</strong><br>
-<strong>关注 AI 的发展，探索 AI 的应用。</strong>
+<strong>香港大学人工智能理学硕士，个人创作者。</strong><br><strong>关注 AI 的发展，探索 AI 的应用。</strong>
 
-<a href="https://by-bai.com/" title="水木玄白的个人网站"><kbd><img width="19" height="19" align="absmiddle" alt="" src="editions/press/read-mark-site.svg"> <strong>个人网站</strong></kbd></a> <a href="https://raw.githubusercontent.com/hi-bai/by-bai/main/editions/press/wechat.png" title="打开水木玄白的公众号二维码"><kbd><img width="19" height="19" align="absmiddle" alt="" src="editions/press/read-mark-wechat.svg"> <strong>公众号</strong></kbd></a> <a href="https://raw.githubusercontent.com/hi-bai/by-bai/main/editions/press/channels.jpg" title="打开水木玄白的视频号二维码"><kbd><img width="19" height="19" align="absmiddle" alt="" src="editions/press/read-mark-channels.svg"> <strong>视频号</strong></kbd></a> <a href="https://space.bilibili.com/478994306" title="水木玄白的B 站主页"><kbd><img width="19" height="19" align="absmiddle" alt="" src="editions/press/read-mark-bili.svg"> <strong>B 站</strong></kbd></a> <a href="https://www.douyin.com/user/MS4wLjABAAAA9pZ5l9tr7Po_6zHDu0UzDI1r75GROGhL_dEaY8PlJBM" title="水木玄白的抖音主页"><kbd><img width="19" height="19" align="absmiddle" alt="" src="editions/press/read-mark-douyin.svg"> <strong>抖音</strong></kbd></a> <a href="https://www.xiaohongshu.com/user/profile/5dbe58f1000000000100aba5" title="水木玄白的小红书主页"><kbd><img width="19" height="19" align="absmiddle" alt="" src="editions/press/read-mark-red.svg"> <strong>小红书</strong></kbd></a>
+<a href="https://by-bai.com/" title="水木玄白的个人网站"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-site.svg"> <strong>个人网站</strong></kbd></a> <a href="https://by-bai.com/assets/print/%E6%B0%B4%E6%9C%A8%E7%8E%84%E7%99%BD-%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7.png" title="打开水木玄白的公众号二维码"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-wechat.svg"> <strong>公众号</strong></kbd></a> <a href="https://by-bai.com/assets/print/%E6%B0%B4%E6%9C%A8%E7%8E%84%E7%99%BD-%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%91%E5%8F%B7.jpg" title="打开水木玄白的视频号二维码"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-channels.svg"> <strong>视频号</strong></kbd></a>　<a href="https://space.bilibili.com/478994306" title="水木玄白的B 站主页"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-bili.svg"> <strong>B 站</strong></kbd></a> <a href="https://www.douyin.com/user/MS4wLjABAAAA9pZ5l9tr7Po_6zHDu0UzDI1r75GROGhL_dEaY8PlJBM" title="水木玄白的抖音主页"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-douyin.svg"> <strong>抖音</strong></kbd></a> <a href="https://www.xiaohongshu.com/user/profile/5dbe58f1000000000100aba5" title="水木玄白的小红书主页"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-red.svg"> <strong>小红书</strong></kbd></a>
 
-<picture><img align="right" width="19%" src="editions/press/read-screen.svg" alt=""></picture><strong><picture><source media="(max-width: 455px)" srcset="editions/press/aiact-small.svg"><img src="editions/press/aiact.svg" height="32" alt="AIACT · AI 产业政策观察"></picture></strong>
+<picture><img align="right" width="17%" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-screen.svg" alt=""></picture><picture><source media="(max-width: 455px)" srcset="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/aiact-small.svg"><img src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/aiact.svg" alt=""></picture>
 
 哪些地方在给 AI 企业发补贴？钱又给了谁？我做了 AIACT，把 **235 个官方来源** 的政策和近 **7000 家机构** 的档案放在了一起。
 
-<a href="https://aiactlib.com/" title="访问 AIACT"><kbd>访问 AIACT ↗</kbd></a>&nbsp;&nbsp;<a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/20261127-aiact.pdf" title="下载 AIACT 开发手记 PDF，18 页"><kbd>↓ 开发手记 PDF</kbd></a><br clear="right">
+<a href="https://aiactlib.com/" title="访问 AIACT"><strong>访问 AIACT ↗</strong></a>　·　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/20261127-aiact.pdf" title="下载 AIACT 开发手记 PDF，18 页"><strong>开发手记 PDF ↓</strong></a><br clear="right">
 
 <h2>文章与视频</h2>
 
 <details>
-<summary><strong>AI 与我们这一代</strong>　<sub>4 篇</sub></summary>
+<summary><strong>AI 与我们这一代</strong> · 4 篇</summary>
 
 <table>
 <tr><td width="440" valign="top"><strong title="数学家可能退场，数学却将重塑文明">数学与文明</strong>　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261211-maths.pdf" title="下载《数学家可能退场，数学却将重塑文明》PDF，6 页"><kbd>↓ PDF</kbd></a> <a href="https://www.bilibili.com/video/BV1xVUfzEEmk/" title="在 B 站观看《数学家可能退场，数学却将重塑文明》"><kbd>视频 ↗</kbd></a></td><td width="440" valign="top"><strong title="如果有一天，抖音里全是 AI">抖音里的 AI</strong>　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261206-douyin.pdf" title="下载《如果有一天，抖音里全是 AI》PDF，9 页"><kbd>↓ PDF</kbd></a> <a href="https://www.bilibili.com/video/BV1fMkRzCESK/" title="在 B 站观看《如果有一天，抖音里全是 AI》"><kbd>视频 ↗</kbd></a></td></tr>
@@ -26,7 +25,7 @@
 </details>
 
 <details>
-<summary><strong>在现场</strong>　<sub>4 篇</sub></summary>
+<summary><strong>在现场</strong> · 4 篇</summary>
 
 <table>
 <tr><td width="440" valign="top"><strong title="曹德旺港大对话实录：100亿办大学、美国工厂、不愿赚的钱">在港大听曹德旺谈教育</strong>　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261012-education.pdf" title="下载《曹德旺港大对话实录：100亿办大学、美国工厂、不愿赚的钱》PDF，6 页"><kbd>↓ PDF · 6 页</kbd></a></td><td width="440" valign="top"><strong title="记李世默、汪扬港大对谈：美国筑起“小院高墙”，中国如何走向“大世界”？">李世默、汪扬港大对谈</strong>　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-003/20260923-dialogue.pdf" title="下载《记李世默、汪扬港大对谈：美国筑起“小院高墙”，中国如何走向“大世界”？》PDF，5 页"><kbd>↓ PDF · 5 页</kbd></a></td></tr>
@@ -36,7 +35,7 @@
 </details>
 
 <details>
-<summary><strong>和 AI 一起做事</strong>　<sub>5 篇</sub></summary>
+<summary><strong>和 AI 一起做事</strong> · 5 篇</summary>
 
 <table>
 <tr><td colspan="2" width="880" valign="top"><strong title="我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说">奇星图志</strong>　<sub>英文科幻小说</sub>　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/20261129-4933.pdf" title="下载《我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说》创作手记 PDF，6 页"><kbd>↓ 创作手记 PDF · 6 页</kbd></a> <a href="https://www.bilibili.com/video/BV19ykvz7EDr/" title="在 B 站观看《我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说》"><kbd>视频 ↗</kbd></a></td></tr>
@@ -48,7 +47,7 @@
 </details>
 
 <details>
-<summary><strong>产业与人物</strong>　<sub>3 篇</sub></summary>
+<summary><strong>产业与人物</strong> · 3 篇</summary>
 
 <table>
 <tr><td width="440" valign="top"><strong title="我把孙宇晨和邵艾伦4小时22分钟的播客，从6.8万字浓缩成了这一篇">孙宇晨与邵艾伦的长谈</strong>　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261010-podcast.pdf" title="下载《我把孙宇晨和邵艾伦4小时22分钟的播客，从6.8万字浓缩成了这一篇》PDF，20 页"><kbd>↓ PDF · 20 页</kbd></a></td><td width="440" valign="top"><strong title="关于 AI 求职的讨论：实习、秋招、Agent，以及越来越不确定的工作">AI 求职与不确定的工作</strong>　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-003/20260917-career.pdf" title="下载《关于 AI 求职的讨论：实习、秋招、Agent，以及越来越不确定的工作》PDF，12 页"><kbd>↓ PDF · 12 页</kbd></a></td></tr>
@@ -58,7 +57,7 @@
 </details>
 
 <details>
-<summary><strong>个人随笔</strong>　<sub>3 篇</sub></summary>
+<summary><strong>个人随笔</strong> · 3 篇</summary>
 
 <table>
 <tr><td width="440" valign="top"><strong title="100关注了，我想认真介绍一下自己">写给一百位朋友</strong>　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261016-myself.pdf" title="下载《100关注了，我想认真介绍一下自己》PDF，3 页"><kbd>↓ PDF · 3 页</kbd></a></td><td width="440" valign="top"><strong title="GPT-3.5 退场前十天，我回去和它说了声再见">和 GPT-3.5 说再见</strong>　<a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261013-gpt35.pdf" title="下载《GPT-3.5 退场前十天，我回去和它说了声再见》PDF，10 页"><kbd>↓ PDF · 10 页</kbd></a></td></tr>
@@ -68,7 +67,7 @@
 </details>
 
 <details>
-<summary><strong>独立短片</strong>　<sub>2 部</sub></summary>
+<summary><strong>独立短片</strong> · 2 部</summary>
 
 <table>
 <tr><td width="440" valign="top"><strong title="静海通信 MARE · 静界">静海通信 MARE · 静界</strong>　<a href="https://www.bilibili.com/video/BV1aUUQz3ECQ/" title="在 B 站观看《静海通信 MARE · 静界》"><kbd>视频 ↗</kbd></a> <a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261224-film-e602d6aa10b19b6e-aaa04b129673.md" title="下载《静海通信 MARE · 静界》创作提示词"><kbd>↓ 提示词</kbd></a></td><td width="440" valign="top"><strong title="不在任何地图上">不在任何地图上</strong>　<a href="https://www.bilibili.com/video/BV1cVkszfETq/" title="在 B 站观看《不在任何地图上》"><kbd>视频 ↗</kbd></a> <a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/minimax-m4.md" title="下载《不在任何地图上》创作提示词"><kbd>↓ 提示词</kbd></a></td></tr>
@@ -78,4 +77,4 @@
 
 ---
 
-<p>© <strong>水木玄白</strong>&nbsp;│&nbsp;转载或改编，请联系我<br><a href="mailto:hbwang0402@163.com"><picture><img align="absmiddle" src="editions/press/letter.svg" height="18" alt=""></picture>&nbsp;hbwang0402@163.com</a></p>
+<p>© <strong>水木玄白</strong>&nbsp;│&nbsp;转载或改编，请联系我<br>✉️&nbsp; <a href="mailto:hbwang0402@163.com">hbwang0402@163.com</a></p>
