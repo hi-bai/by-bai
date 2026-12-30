@@ -4,7 +4,9 @@
 
 2026 年 12 月刊　·　VOL. 006
 
-> 这几天，为了应付港大的期末考试，我一直在让 AI 教我怎么在没有 AI 的情况下做数学题。
+> 我一直在让 AI 教我怎么在没有 AI 的情况下做数学题。
+
+**2026 AI 年终回顾：等一下，养龙虾居然是今年的事？**<br>12.27　[PDF 下载](https://github.com/hi-bai/by-bai/releases/download/vol-006/20261227-ai-2026.pdf) · 25 页　[B 站视频](https://www.bilibili.com/video/BV1ye2pz3EST/)
 
 **一代人有一代人的八换一**<br>12.24　[PDF 下载](https://github.com/hi-bai/by-bai/releases/download/vol-006/20261224-eight-for-one.pdf) · 12 页　[B 站视频](https://www.bilibili.com/video/BV16ySazKEUv/)
 

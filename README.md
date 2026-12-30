@@ -2,7 +2,7 @@
 
 <strong><picture><source media="(max-width: 640px)" srcset="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/bai-small.svg"><img src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/bai.svg" width="100%" alt="" title="水木玄白 · By Bai　去世界里寻找时代的答案。"></picture></strong>
 
-<strong>香港大学人工智能理学硕士，个人创作者。</strong><br><strong>关注 AI 的发展，探索 AI 的应用。</strong>
+<strong>我写产业观察，也写科幻小说。偶尔拍短片，做些自己想用的工具。</strong>
 
 <a href="https://by-bai.com/" title="水木玄白的个人网站"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@ea23c5e8feecaf89d435256d43ed55c6aa132253/editions/press/read-mark-site.svg"> <strong>个人网站</strong></kbd></a> <a href="https://by-bai.com/assets/print/%E6%B0%B4%E6%9C%A8%E7%8E%84%E7%99%BD-%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7.png" title="打开水木玄白的公众号二维码"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-wechat.svg"> <strong>公众号</strong></kbd></a> <a href="https://by-bai.com/assets/print/%E6%B0%B4%E6%9C%A8%E7%8E%84%E7%99%BD-%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%91%E5%8F%B7.jpg" title="打开水木玄白的视频号二维码"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-channels.svg"> <strong>视频号</strong></kbd></a>　<a href="https://space.bilibili.com/478994306" title="水木玄白的B 站主页"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-bili.svg"> <strong>B 站</strong></kbd></a> <a href="https://www.douyin.com/user/MS4wLjABAAAA9pZ5l9tr7Po_6zHDu0UzDI1r75GROGhL_dEaY8PlJBM" title="水木玄白的抖音主页"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-douyin.svg"> <strong>抖音</strong></kbd></a> <a href="https://www.xiaohongshu.com/user/profile/5dbe58f1000000000100aba5" title="水木玄白的小红书主页"><kbd><img align="absmiddle" alt="" src="https://cdn.jsdelivr.net/gh/hi-bai/by-bai@6bd1cb503d4fcfa6b7e9feb851457af33b9140fc/editions/press/read-mark-red.svg"> <strong>小红书</strong></kbd></a>
 
@@ -17,9 +17,10 @@
 <h2>文章与视频</h2>
 
 <details>
-<summary><strong>AI 与我们这一代</strong>  ┈┈┈┈ 5 篇</summary>
+<summary><strong>AI 与我们这一代</strong>  ┈┈┈┈ 6 篇</summary>
 
 <table>
+<tr><td width="920"><strong title="2026 AI 年终回顾：等一下，养龙虾居然是今年的事？">2026 AI 年终回顾</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1ye2pz3EST/" title="在 B 站观看《2026 AI 年终回顾：等一下，养龙虾居然是今年的事？》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261227-ai-2026.pdf" title="下载《2026 AI 年终回顾：等一下，养龙虾居然是今年的事？》PDF，25 页">PDF 下⁠载</a></td></tr>
 <tr><td width="920"><strong title="一代人有一代人的八换一">八换一</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV16ySazKEUv/" title="在 B 站观看《一代人有一代人的八换一》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261224-eight-for-one.pdf" title="下载《一代人有一代人的八换一》PDF，12 页">PDF 下⁠载</a></td></tr>
 <tr><td width="920"><strong title="数学家可能退场，数学却将重塑文明">数学与文明</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1xVUfzEEmk/" title="在 B 站观看《数学家可能退场，数学却将重塑文明》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261211-maths.pdf" title="下载《数学家可能退场，数学却将重塑文明》PDF，6 页">PDF 下⁠载</a></td></tr>
 <tr><td width="920"><strong title="如果有一天，抖音里全是 AI">抖音里的 AI</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1fMkRzCESK/" title="在 B 站观看《如果有一天，抖音里全是 AI》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261206-douyin.pdf" title="下载《如果有一天，抖音里全是 AI》PDF，9 页">PDF 下⁠载</a></td></tr>
@@ -90,4 +91,4 @@
 
 ---
 
-<p>© <strong>水木玄白</strong>&nbsp;│&nbsp;转载或改编，请联系我<br>✉️&nbsp; <a href="mailto:hbwang0402@163.com">hbwang0402@163.com</a></p>
+<p>© <strong>水木玄白</strong> · By Bai</p>
