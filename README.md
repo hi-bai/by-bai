@@ -26,13 +26,19 @@
 <details>
 <summary><strong>往期作品</strong> · 17 件</summary>
 <p></p>
-<p><strong>AI 与我们这一代</strong> · 2 篇</p>
+<details>
+<summary>AI 与我们这一代 · 2 篇</summary>
+<p></p>
 <table>
 <tr><td width="920"><strong title="AI 与我们这一代 · AI 正在改变人类文明的基础">文明的基础</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1ctCTzJE6r/" title="在 B 站观看《AI 正在改变人类文明的基础》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261203-civilization.pdf" title="下载《AI 正在改变人类文明的基础》PDF，5 页">PDF 下⁠载</a></td></tr>
 <tr><td width="920"><strong title="AI 与我们这一代 · 读完国家关于 AI 与就业的 18 条意见，我想聊聊我们这一代人的未来">我们这一代</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1XCCjzFExF/" title="在 B 站观看《读完国家关于 AI 与就业的 18 条意见，我想聊聊我们这一代人的未来》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261026-jobs.pdf" title="下载《读完国家关于 AI 与就业的 18 条意见，我想聊聊我们这一代人的未来》PDF，8 页">PDF 下⁠载</a></td></tr>
 </table>
 
-<p><strong>在现场</strong> · 4 篇</p>
+</details>
+
+<details>
+<summary>在现场 · 4 篇</summary>
+<p></p>
 <table>
 <tr><td width="920" colspan="2"><strong title="在现场 · 曹德旺港大对话实录：100亿办大学、美国工厂、不愿赚的钱">曹德旺港大对话录</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261012-education.pdf" title="下载《曹德旺港大对话实录：100亿办大学、美国工厂、不愿赚的钱》PDF，6 页">PDF 下⁠载</a></td></tr>
 <tr><td width="920" colspan="2"><strong title="在现场 · 记李世默、汪扬港大对谈：美国筑起“小院高墙”，中国如何走向“大世界”？">李世默与汪扬对谈</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-003/20260923-dialogue.pdf" title="下载《记李世默、汪扬港大对谈：美国筑起“小院高墙”，中国如何走向“大世界”？》PDF，5 页">PDF 下⁠载</a></td></tr>
@@ -40,7 +46,11 @@
 <tr><td width="920" colspan="2"><strong title="在现场 · 【万字参观记】我在世界机器人大会逛了一整天：一台机器人，究竟怎样学会行动？">走进世界机器人大会</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-003/20260905-robotics.pdf" title="下载《【万字参观记】我在世界机器人大会逛了一整天：一台机器人，究竟怎样学会行动？》PDF，25 页">PDF 下⁠载</a></td></tr>
 </table>
 
-<p><strong>和 AI 一起做事</strong> · 5 篇</p>
+</details>
+
+<details>
+<summary>和 AI 一起做事 · 5 篇</summary>
+<p></p>
 <table>
 <tr><td width="920"><strong title="和 AI 一起做事 · 英文科幻小说 · 我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说">奇星图志</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV19ykvz7EDr/" title="在 B 站观看《我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Complete.pdf" title="下载《奇星图志》全册 PDF，含创作手记，共 2,005 页">全册 PDF 下⁠载</a></td></tr>
 <tr><td width="920" colspan="2"><strong title="和 AI 一起做事 · 我把电脑交给了 AI，一周时间，从天书课件，到期中的 81 分">我把电脑交给了 AI</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261024-exam.pdf" title="下载《我把电脑交给了 AI，一周时间，从天书课件，到期中的 81 分》PDF，12 页">PDF 下⁠载</a></td></tr>
@@ -49,14 +59,22 @@
 <tr><td width="920" colspan="2"><strong title="和 AI 一起做事 · GitHub 只会下载代码？从入门到多 AI 协作，我整理了这篇近万字的学习笔记">GitHub 与多 AI 协作</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-003/20260910-github.pdf" title="下载《GitHub 只会下载代码？从入门到多 AI 协作，我整理了这篇近万字的学习笔记》PDF，19 页">PDF 下⁠载</a></td></tr>
 </table>
 
-<p><strong>产业与人物</strong> · 3 篇</p>
+</details>
+
+<details>
+<summary>产业与人物 · 3 篇</summary>
+<p></p>
 <table>
 <tr><td width="920" colspan="2"><strong title="产业与人物 · 我把孙宇晨和邵艾伦4小时22分钟的播客，从6.8万字浓缩成了这一篇">孙宇晨与邵艾伦长谈</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261010-podcast.pdf" title="下载《我把孙宇晨和邵艾伦4小时22分钟的播客，从6.8万字浓缩成了这一篇》PDF，20 页">PDF 下⁠载</a></td></tr>
 <tr><td width="920" colspan="2"><strong title="产业与人物 · 关于 AI 求职的讨论：实习、秋招、Agent，以及越来越不确定的工作">AI 求职的不确定性</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-003/20260917-career.pdf" title="下载《关于 AI 求职的讨论：实习、秋招、Agent，以及越来越不确定的工作》PDF，12 页">PDF 下⁠载</a></td></tr>
 <tr><td width="920" colspan="2"><strong title="产业与人物 · 大模型时代的三重产业结构：基座、场景与流量">大模型产业三层结构</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-001/20250327-models.pdf" title="下载《大模型时代的三重产业结构：基座、场景与流量》PDF，4 页">PDF 下⁠载</a></td></tr>
 </table>
 
-<p><strong>个人随笔</strong> · 3 篇</p>
+</details>
+
+<details>
+<summary>个人随笔 · 3 篇</summary>
+<p></p>
 <table>
 <tr><td width="920" colspan="2"><strong title="个人随笔 · 100关注了，我想认真介绍一下自己">写给一百位朋友</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261016-myself.pdf" title="下载《100关注了，我想认真介绍一下自己》PDF，3 页">PDF 下⁠载</a></td></tr>
 <tr><td width="920" colspan="2"><strong title="个人随笔 · GPT-3.5 退场前十天，我回去和它说了声再见">和 GPT-3.5 说再见</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261013-gpt35.pdf" title="下载《GPT-3.5 退场前十天，我回去和它说了声再见》PDF，10 页">PDF 下⁠载</a></td></tr>
@@ -65,11 +83,13 @@
 
 </details>
 
+</details>
+
 <h2>创作工具</h2>
 
 <table>
-<tr><td width="920"><strong>Prompts &amp; Skills</strong></td><td width="32%" align="center"><a href="https://by-bai.com/prompts/">在线使用</a></td></tr>
-<tr><td width="920"><strong>Agent Director</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/agent-director">开源仓库</a></td></tr>
+<tr><td width="920"><strong>Prompts &amp; Skills</strong></td><td width="32%" align="center"><a href="https://by-bai.com/prompts/" title="在线使用">在⁠线⁠使⁠用</a></td></tr>
+<tr><td width="920"><strong>Agent Director</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/agent-director" title="开源仓库">开⁠源⁠仓⁠库</a></td></tr>
 </table>
 
 ---
