@@ -16,7 +16,7 @@
 <h3>作品月刊</h3>
 
 <details open>
-<summary><strong title="2026 年 12 月刊">第 006 期</strong>　数学与文明</summary>
+<summary><strong>2026.12</strong>　数学与文明</summary>
 <p></p>
 <table>
 <tr><td width="920"><strong title="AI 与我们这一代 · 2026 AI 年终回顾：等一下，养龙虾居然是今年的事？">2026 AI 年⁠终⁠回⁠顾</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1ye2pz3EST/" title="在 B 站观看《2026 AI 年终回顾：等一下，养龙虾居然是今年的事？》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261227-ai-2026.pdf" title="下载《2026 AI 年终回顾：等一下，养龙虾居然是今年的事？》PDF，25 页">PDF 下⁠载</a></td></tr>
@@ -31,7 +31,7 @@
 </details>
 
 <details>
-<summary><strong title="2026 年 11 月刊">第 005 期</strong>　AI 产业政策观察</summary>
+<summary><strong>2026.11</strong>　AI 产业政策观察</summary>
 <p></p>
 <table>
 <tr><td width="920"><strong title="和 AI 一起做事 · 英文科幻小说 · 我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说">奇星图志</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV19ykvz7EDr/" title="在 B 站观看《我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Complete.pdf" title="下载《奇星图志》全册 PDF，含创作手记，共 2,005 页">全册 PDF 下⁠载</a></td></tr>
@@ -41,7 +41,7 @@
 </details>
 
 <details>
-<summary><strong title="2026 年 10 月刊">第 004 期</strong>　我们这一代</summary>
+<summary><strong>2026.10</strong>　我们这一代</summary>
 <p></p>
 <table>
 <tr><td width="920"><strong title="AI 与我们这一代 · 读完国家关于 AI 与就业的 18 条意见，我想聊聊我们这一代人的未来">我们这一代</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1XCCjzFExF/" title="在 B 站观看《读完国家关于 AI 与就业的 18 条意见，我想聊聊我们这一代人的未来》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261026-jobs.pdf" title="下载《读完国家关于 AI 与就业的 18 条意见，我想聊聊我们这一代人的未来》PDF，8 页">PDF 下⁠载</a></td></tr>
@@ -56,7 +56,7 @@
 </details>
 
 <details>
-<summary><strong title="2026 年 9 月刊">第 003 期</strong>　机器如何行动</summary>
+<summary><strong>2026.09</strong>　机器如何行动</summary>
 <p></p>
 <table>
 <tr><td width="920" colspan="2"><strong title="和 AI 一起做事 · 《高性价比人生指南》：现代人的齐民要术，一本书背后的 AI 知识工程">一本书的 AI 知⁠识⁠工⁠程</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-003/20260927-guide.pdf" title="下载《《高性价比人生指南》：现代人的齐民要术，一本书背后的 AI 知识工程》PDF，10 页">PDF 下⁠载</a></td></tr>
@@ -70,7 +70,7 @@
 </details>
 
 <details>
-<summary><strong title="2026 年 8 月刊">第 002 期</strong>　初到香港</summary>
+<summary><strong>2026.08</strong>　初到香港</summary>
 <p></p>
 <table>
 <tr><td width="920" colspan="2"><strong title="个人随笔 · 在香港险些被骗之后，我开始重新理解诈骗">初到香港，险些被骗</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-002/20260831-hong-kong.pdf" title="下载《在香港险些被骗之后，我开始重新理解诈骗》PDF，11 页">PDF 下⁠载</a></td></tr>
@@ -79,7 +79,7 @@
 </details>
 
 <details>
-<summary><strong title="2025 年 3 月刊">第 001 期</strong>　大模型的三层结构</summary>
+<summary><strong>2025.03</strong>　大模型的三层结构</summary>
 <p></p>
 <table>
 <tr><td width="920" colspan="2"><strong title="产业与人物 · 大模型时代的三重产业结构：基座、场景与流量">大模型产业三层结构</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-001/20250327-models.pdf" title="下载《大模型时代的三重产业结构：基座、场景与流量》PDF，4 页">PDF 下⁠载</a></td></tr>
