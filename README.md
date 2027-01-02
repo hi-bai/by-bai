@@ -27,7 +27,7 @@
 <summary><strong>往期作品</strong> · 17 件</summary>
 <p></p>
 <details>
-<summary>AI 与我们这一代 · 2 篇</summary>
+<summary>&ensp;&thinsp;AI 与我们这一代 · 2 篇</summary>
 <p></p>
 <table>
 <tr><td width="920"><strong title="AI 与我们这一代 · AI 正在改变人类文明的基础">文明的基础</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV1ctCTzJE6r/" title="在 B 站观看《AI 正在改变人类文明的基础》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-006/20261203-civilization.pdf" title="下载《AI 正在改变人类文明的基础》PDF，5 页">PDF 下⁠载</a></td></tr>
@@ -37,7 +37,7 @@
 </details>
 
 <details>
-<summary>在现场 · 4 篇</summary>
+<summary>&ensp;&thinsp;在现场 · 4 篇</summary>
 <p></p>
 <table>
 <tr><td width="920" colspan="2"><strong title="在现场 · 曹德旺港大对话实录：100亿办大学、美国工厂、不愿赚的钱">曹德旺港大对话录</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261012-education.pdf" title="下载《曹德旺港大对话实录：100亿办大学、美国工厂、不愿赚的钱》PDF，6 页">PDF 下⁠载</a></td></tr>
@@ -49,7 +49,7 @@
 </details>
 
 <details>
-<summary>和 AI 一起做事 · 5 篇</summary>
+<summary>&ensp;&thinsp;和 AI 一起做事 · 5 篇</summary>
 <p></p>
 <table>
 <tr><td width="920"><strong title="和 AI 一起做事 · 英文科幻小说 · 我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说">奇星图志</strong></td><td width="20%" align="center"><a href="https://www.bilibili.com/video/BV19ykvz7EDr/" title="在 B 站观看《我用 AI 把生词本里的 4933 个词，写成了五册英文科幻小说》">视⁠频</a></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-005/Atlas_of_Strange_Worlds_Complete.pdf" title="下载《奇星图志》全册 PDF，含创作手记，共 2,005 页">全册 PDF 下⁠载</a></td></tr>
@@ -62,7 +62,7 @@
 </details>
 
 <details>
-<summary>产业与人物 · 3 篇</summary>
+<summary>&ensp;&thinsp;产业与人物 · 3 篇</summary>
 <p></p>
 <table>
 <tr><td width="920" colspan="2"><strong title="产业与人物 · 我把孙宇晨和邵艾伦4小时22分钟的播客，从6.8万字浓缩成了这一篇">孙宇晨与邵艾伦长谈</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261010-podcast.pdf" title="下载《我把孙宇晨和邵艾伦4小时22分钟的播客，从6.8万字浓缩成了这一篇》PDF，20 页">PDF 下⁠载</a></td></tr>
@@ -73,7 +73,7 @@
 </details>
 
 <details>
-<summary>个人随笔 · 3 篇</summary>
+<summary>&ensp;&thinsp;个人随笔 · 3 篇</summary>
 <p></p>
 <table>
 <tr><td width="920" colspan="2"><strong title="个人随笔 · 100关注了，我想认真介绍一下自己">写给一百位朋友</strong></td><td width="32%" align="center"><a href="https://github.com/hi-bai/by-bai/releases/download/vol-004/20261016-myself.pdf" title="下载《100关注了，我想认真介绍一下自己》PDF，3 页">PDF 下⁠载</a></td></tr>
